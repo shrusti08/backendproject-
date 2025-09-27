@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Product Card with Features</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+    .product-card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 320px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+    .product-name {
+      font-size: 1.4em;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .product-price {
+      font-size: 1.2em;
+      color: #007BFF;
+      margin-bottom: 20px;
+    }
+    .features {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+    .features h3 {
+      margin-bottom: 10px;
+      color: #444;
+      font-size: 1.2em;
+    }
+    .features ul {
+      list-style: disc inside;
+      padding-left: 0;
+      margin: 0;
+      color: #555;
+      font-size: 0.95em;
+    }
+    .add-to-cart-btn {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+    .add-to-cart-btn:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product-card">
+    <img src="https://sm.pcmag.com/t/pcmag_me/review/n/nothing-ea/nothing-ear-2_ubuw.1920.jpg" alt="airpods" />
+    <div class="product-name">Airpods</div>
+    <div class="product-price">$599.99</div>
+
+    <div class="features">
+      <h3>Features:</h3>
+      <ul>
+        <li>Wireless and cable-free</li>
+        <li>Easy automatic pairing with Apple devices</li>
+       <li>High-quality sound</li>
+       <li>Built-in microphone for calls and Siri</li>
+       <li>Touch or press controls</li>
+      </ul>
+    </div>
+
+    <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+  </div>
+
+  <script>
+    function addToCart() {
+      alert("Added Airpods to cart!");
+    }
+  </script>
+
+</body>
+</html>

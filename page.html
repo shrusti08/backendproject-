@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Image Grid</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color:lightblue;
+      color: #333;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+      color: purple;
+    }
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .image-item {
+      background: white;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.05);
+    }
+    .image-item img {
+      width: 200px;
+      height: 200px;
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 4px;
+    }
+    .image-item p {
+      margin: 20px;;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>ElectroNest</h1>
+  <h2>Find your perfect gadget today — top brands, amazing deals!</h2>
+  <div class="image-grid">
+    <div class="image-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS8a98YcISXlnsbrCTPy8a8AfGj05BtxWR8g&s" alt="Laptop" />
+      <p>Laptop</p>
+      <button onclick="lappy()">View Details</button>
+    </div>
+    <div class="image-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTisWKxHiyxihNs59yUWK_LENEAIFodCP0ddQ&s" alt="Monitor" />
+      <p>Computer</p>
+      <button onclick="computer()">View Details</button>
+    </div>
+    <div class="image-item">
+      <img src="https://sm.pcmag.com/t/pcmag_me/review/n/nothing-ea/nothing-ear-2_ubuw.1920.jpg" alt="AirPods" />
+      <p>AirPods</p>
+      <button onclick="airpods()">View Details</button>
+    </div>
+    <div class="image-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXrmbEEUOzvUm5sSXoEL0gjmTUutwQSDqKpg&s" alt="Phone" />
+      <p>Phone</p>
+      <button onclick="mobile()">View Details</button>
+    </div>
+  </div>
+
+<script>
+
+    function mobile(){
+    window.location.href="/phone";
+  } 
+
+  function lappy(){
+    window.location.href="/laptop";
+  } 
+    function airpods(){
+    window.location.href="/airpods";
+  } 
+    function computer(){
+    window.location.href="/computer";
+  } 
+  
+</script>
+  
+
+</body>
+</html>
